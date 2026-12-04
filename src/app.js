@@ -167,7 +167,7 @@ const allowedOrigins =
 
 app.use(
   cors({
-    origin: "http://business-bill-git-main-yashmarviya99.vercel.app",
+    origin: "https://business-bill.vercel.app",
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
