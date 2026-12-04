@@ -115,53 +115,61 @@ const allowedOrigins =
     )
     .filter(Boolean);
 
+// app.use(
+//   cors({
+//     origin: (origin, callback) => {
+//       if (!origin) {
+//         return callback(
+//           null,
+//           true
+//         );
+//       }
+
+//       if (
+//         allowedOrigins.includes(
+//           origin
+//         )
+//       ) {
+//         return callback(
+//           null,
+//           true
+//         );
+//       }
+
+//       return callback(
+//         new Error(
+//           "CORS origin is not allowed"
+//         )
+//       );
+//     },
+
+//     credentials: true,
+
+//     methods: [
+//       "GET",
+//       "POST",
+//       "PUT",
+//       "PATCH",
+//       "DELETE",
+//       "OPTIONS",
+//     ],
+
+//     allowedHeaders: [
+//       "Content-Type",
+//       "Authorization",
+//       "X-Requested-With",
+//       "x-company-id",
+//       "x-branch-id",
+//       "x-financial-year-id",
+//     ],
+//   })
+// );
+
 app.use(
   cors({
-    origin: (origin, callback) => {
-      if (!origin) {
-        return callback(
-          null,
-          true
-        );
-      }
-
-      if (
-        allowedOrigins.includes(
-          origin
-        )
-      ) {
-        return callback(
-          null,
-          true
-        );
-      }
-
-      return callback(
-        new Error(
-          "CORS origin is not allowed"
-        )
-      );
-    },
-
-    credentials: true,
-
-    methods: [
-      "GET",
-      "POST",
-      "PUT",
-      "PATCH",
-      "DELETE",
-      "OPTIONS",
-    ],
-
-    allowedHeaders: [
-      "Content-Type",
-      "Authorization",
-      "X-Requested-With",
-      "x-company-id",
-      "x-branch-id",
-      "x-financial-year-id",
-    ],
+    origin: "http://business-bill-git-main-yashmarviya99.vercel.app",
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
 
