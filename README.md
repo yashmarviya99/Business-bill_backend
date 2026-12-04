@@ -658,5 +658,3 @@ Contributions and improvements are welcome.
   <strong>Business Bill Backend</strong><br>
   <sub>Secure API for Billing · Inventory · Accounting</sub>
 </p>
-#   B u s i n e s s - b i l l _ b a c k e n d  
- 
